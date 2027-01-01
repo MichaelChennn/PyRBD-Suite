@@ -8,4 +8,4 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # Add subdirectory for core components
-add_subdirectory(src)
+add_subdirectory(src/pyrbd_core/_core)

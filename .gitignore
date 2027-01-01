@@ -1,25 +1,19 @@
-# VSCode settings
-# .vscode/
+# Our own results and figures stay on the local machine
+benchmark/results/
+plots/*/data/
+plots/*/figures*/
+plots/*/output/
 
-# Build artifacts
-**/build/
-
-# Benchmark results
-benchmark/**/results/
-benchmark/**/*.csv
-
-# Python cache and metadata
-__pycache__/
-*.egg-info/
-
-# Scalability scripts and outputs
-scalability/*
-
-# Ignore all large topology files csv files
+# Path sets, cut sets and Boolean expressions computed from the topologies (up to 8.5 GB)
 topologies/**/*.csv
 
-# Compiled shared objects
+# Build artifacts
+build/
 *.so
+__pycache__/
+*.egg-info/
+.pytest_cache/
 
-# .DS_Store files (macOS)
-*.DS_Store
+# Editor and system files
+.vscode/
+.DS_Store
