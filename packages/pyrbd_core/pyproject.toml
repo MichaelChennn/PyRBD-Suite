@@ -1,9 +1,17 @@
 [build-system]
-requires = ["setuptools>=45", "wheel", "pybind11>=2.13"]
+requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyrbd_core"
 version = "1.0.0"
-description = "Unified C++ core for PyRBD-Suite reliability analysis"
-requires-python = ">=3.8"
+description = "Path sets, cut sets and availability in C++"
+requires-python = ">=3.10"
+dependencies = [
+    "networkx",
+    "pandas",
+    "tqdm",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
